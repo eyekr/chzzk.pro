@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHZZK.PRO</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, "Noto Sans KR", sans-serif;
+      color: #222;
+      background: #f7f9fb;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 18px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+      color: #00a67e;
+    }
+
+    nav a {
+      margin-left: 24px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #00a67e;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 90px 20px 70px;
+      background: linear-gradient(135deg, #e9fff8, #f7f9fb);
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #555;
+      margin-bottom: 32px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 28px;
+      background: #00a67e;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    .section h2 {
+      text-align: center;
+      margin-bottom: 36px;
+      font-size: 28px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #00a67e;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #222;
+      color: #aaa;
+      margin-top: 70px;
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 14px;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .cards {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">CHZZK.PRO</div>
+  <nav>
+    <a href="#">홈</a>
+    <a href="#">서비스</a>
+    <a href="#">신청하기</a>
+    <a href="#">문의</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>치지직 스트리머를 위한<br>간편한 프로필 주소</h1>
+  <p>닉네임.chzzk.pro 형태로 나만의 방송 링크를 만들어보세요.</p>
+  <a href="#" class="btn">도메인 신청하기</a>
+</section>
+
+<section class="section">
+  <h2>제공 서비스</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>서브도메인 제공</h3>
+      <p>원하는 닉네임으로 간단한 방송 주소를 사용할 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+      <h3>방송 링크 연결</h3>
+      <p>치지직 채널, 디스코드, 유튜브 등 여러 링크를 한 곳에 모을 수 있습니다.</p>
+    </div>
+
+    <div class="card">
+      <h3>개인 페이지</h3>
+      <p>스트리머 소개, 방송 일정, 공지사항을 간단하게 표시할 수 있습니다.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  본 사이트는 네이버 치지직 공식 서비스가 아닌 비공식 개인 서비스입니다.<br>
+  © 2026 CHZZK.PRO
+</footer>
+
+</body>
+</html>
